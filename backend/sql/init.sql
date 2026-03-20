@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS deadline_driven;
+USE deadline_driven;
+
+CREATE TABLE IF NOT EXISTS users (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    full_name VARCHAR(120) NOT NULL,
+    email VARCHAR(180) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    role VARCHAR(40) NOT NULL
+);
